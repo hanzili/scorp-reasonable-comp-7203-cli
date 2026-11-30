@@ -1,0 +1,131 @@
+{
+  "inputs": {
+    "entityName": "Summit Ridge Advisory Inc. (S-Corp)",
+    "shareholderName": "Jordan Vance (100% Shareholder)",
+    "taxYear": 2026,
+    "ownershipPct": 100,
+    "filingStatus": "mfj",
+    "netProfitBeforeSalaryCents": 34000000,
+    "proposedW2SalaryCents": 11850000,
+    "plannedDistributionsCents": 14500000,
+    "healthInsurance2PctCents": 1440000,
+    "otherTaxableIncomeCents": 25500000,
+    "standardOrItemizedDeductionCents": 3220000,
+    "stateTaxRatePct": 5.0,
+    "stateScorpSurchargePct": 0,
+    "stateScorpMinTaxCents": 0,
+    "ubiaCents": 4500000,
+    "isSstb": false,
+    "enableSolo401k": true,
+    "ownerAgeBand": "under50",
+    "sCorpAdminCostCents": 240000
+  },
+  "duties": [
+    {
+      "id": "duty-exec",
+      "category": "Executive",
+      "roleTitle": "Chief Executive / Strategy & Governance",
+      "blsCode": "11-1011",
+      "proficiency": "High",
+      "annualHours": 300,
+      "hourlyRateCents": 9500
+    },
+    {
+      "id": "duty-ops",
+      "category": "Operations & Delivery",
+      "roleTitle": "Principal Operations & Technical Lead",
+      "blsCode": "11-1021",
+      "proficiency": "High",
+      "annualHours": 800,
+      "hourlyRateCents": 6750
+    },
+    {
+      "id": "duty-sales",
+      "category": "Sales & BD",
+      "roleTitle": "Account Executive & Client Acquisition",
+      "blsCode": "41-3091",
+      "proficiency": "Median",
+      "annualHours": 400,
+      "hourlyRateCents": 5250
+    },
+    {
+      "id": "duty-finance",
+      "category": "Bookkeeping & Finance",
+      "roleTitle": "Bookkeeping, A/R & Billing Coordinator",
+      "blsCode": "43-3031",
+      "proficiency": "Median",
+      "annualHours": 300,
+      "hourlyRateCents": 2900
+    },
+    {
+      "id": "duty-admin",
+      "category": "Administration",
+      "roleTitle": "Office Admin, Scheduling & Clerical",
+      "blsCode": "43-6014",
+      "proficiency": "Low",
+      "annualHours": 280,
+      "hourlyRateCents": 2250
+    }
+  ],
+  "form7203": {
+    "begStockBasisCents": 1250000,
+    "capitalContributionsCents": 0,
+    "ordinaryBusinessIncomeCents": 16610925,
+    "separatelyStatedIncomeCents": 185000,
+    "taxExemptIncomeCents": 45000,
+    "excessDepletionCents": 0,
+    "nonDividendDistributionsCents": 14500000,
+    "nondeductibleExpensesCents": 240000,
+    "electLossesBeforeNondeductible1367g": false,
+    "debts": [
+      {
+        "id": "debt-direct-1",
+        "label": "Direct Shareholder Promissory Note (2024 Working Capital)",
+        "loanType": "direct_formal_note",
+        "begFaceBalanceCents": 2800000,
+        "begDebtBasisCents": 1800000,
+        "newLoanAdvancesCents": 0,
+        "principalRepaymentsCents": 0
+      },
+      {
+        "id": "debt-bank-guaranteed",
+        "label": "First Regional SBA Line of Credit (Personally Guaranteed — Excluded)",
+        "loanType": "third_party_guaranteed",
+        "begFaceBalanceCents": 7500000,
+        "begDebtBasisCents": 0,
+        "newLoanAdvancesCents": 0,
+        "principalRepaymentsCents": 0
+      }
+    ],
+    "lossCategories": [
+      {
+        "id": "ordinary",
+        "label": "Ordinary Business Loss",
+        "k1Reference": "Schedule K-1 Box 1 (if negative)",
+        "priorYearSuspendedCents": 420000,
+        "currentYearLossCents": 0
+      },
+      {
+        "id": "sec179",
+        "label": "Section 179 Expense Deduction",
+        "k1Reference": "Schedule K-1 Box 11",
+        "priorYearSuspendedCents": 0,
+        "currentYearLossCents": 380000
+      },
+      {
+        "id": "capital",
+        "label": "Net Short-Term / Long-Term Capital Loss",
+        "k1Reference": "Schedule K-1 Boxes 8a / 9a",
+        "priorYearSuspendedCents": 0,
+        "currentYearLossCents": 0
+      },
+      {
+        "id": "other",
+        "label": "Charitable & Other Separately Stated Deductions",
+        "k1Reference": "Schedule K-1 Box 12 (Codes A–G)",
+        "priorYearSuspendedCents": 0,
+        "currentYearLossCents": 150000
+      }
+    ]
+  }
+}

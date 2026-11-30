@@ -1,0 +1,38 @@
+{
+  "name": "scorp-reasonable-comp-7203-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for 2026 S-Corp Reasonable Compensation optimization ($1,000-increment W-2 sweep balancing FICA, §199A QBI & Solo 401(k)), Cost-Approach Duty Benchmarking, IRS Audit Risk scoring, 2% Shareholder Health Insurance W-2 tie-out, and IRS Form 7203 Parts I–III Stock & Debt Basis rollforward ($0.00 conservation tie-out).",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "scorp-comp": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "s-corp",
+    "form-7203",
+    "reasonable-compensation",
+    "qbi-199a",
+    "solo-401k",
+    "irs",
+    "tax-planning",
+    "accounting",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://scorp.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/scorp-reasonable-comp-7203-cli.git"
+  }
+}
